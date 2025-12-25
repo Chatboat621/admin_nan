@@ -1,0 +1,141 @@
+/* ===========================================================
+   🧠 Prompt Page – Glassmorphic Style (Dashboard Sidebar Compatible)
+=========================================================== */
+
+.dashboard-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: "Poppins", sans-serif;
+}
+
+/* RIGHT CONTENT AREA */
+.dashboard-main {
+  flex: 1;
+  padding: 50px 60px;
+  overflow-y: auto;
+  background: radial-gradient(circle at top left, #f8fafc, #eef2ff);
+}
+
+/* PAGE TITLE */
+.page-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* Wider Glass Form Container */
+.prompt-container {
+  width: 850px;            /* increased width */
+  margin: 0 auto;          /* center it */
+  padding: 3rem;
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(35px);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title inside container */
+.prompt-title {
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 1.9rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+/* Form layout */
+.prompt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+/* Labels */
+.input-label {
+  font-size: 1rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+/* Inputs & Textarea */
+.input-field,
+.textarea-field {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  color: #1e293b;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.input-field:focus,
+.textarea-field:focus {
+  border-color: #fb923c;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.25);
+  transform: scale(1.01);
+}
+
+/* Submit Button */
+.submit-btn {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  box-shadow: 0 6px 18px rgba(249, 115, 22, 0.3);
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #fb923c, #f97316);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(249, 115, 22, 0.4);
+}
+
+/* Success Banner */
+.success-banner {
+  background: #d1fae5;
+  border-left: 5px solid #10b981;
+  padding: 14px 18px;
+  border-radius: 10px;
+  color: #065f46;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.avatar-preview {
+  width: 90px;       /* 🎯 Control image width */
+  height: 90px;      /* 🎯 Control image height */
+  object-fit: cover;  /* Avoid stretching */
+  border-radius: 50%; /* Make circle */
+  display: block;
+  margin: 10px 0;
+  border: 2px solid #ddd;
+}
+

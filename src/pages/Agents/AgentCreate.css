@@ -1,0 +1,84 @@
+.dashboard-main {
+  flex: 1;
+  padding: 50px;
+  background: radial-gradient(circle at top left, #f8fafc, #eef2ff);
+  overflow-y: auto;
+}
+
+/* Center the card */
+.agent-glass-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* Glass form card */
+.agent-card {
+  width: 650px;
+  padding: 2.5rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(25px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.agent-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+/* Form fields */
+.agent-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.form-group input {
+  padding: 0.9rem 1rem;
+  width: 100%;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: rgba(255,255,255,0.8);
+  font-size: 1rem;
+  transition: 0.25s;
+}
+
+.form-group input:focus {
+  border-color: #fb923c;
+  box-shadow: 0 0 10px rgba(249,115,22,0.3);
+}
+
+/* Submit Button */
+.submit-btn {
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Response message */
+.response-message {
+  margin-top: 15px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #065f46;
+}
